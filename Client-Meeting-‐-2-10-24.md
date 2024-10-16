@@ -30,5 +30,5 @@ We talked with the client about their needs for a backup system for their web, w
 ---
 
 ## 3. Next Steps:
-- Start working on the system requirements based on the client’s needs.
+- Start working on the system requirements based on the client’s needs..
 
