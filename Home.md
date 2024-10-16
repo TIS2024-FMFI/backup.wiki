@@ -1,8 +1,6 @@
-# Backup System
+# Backup System - Meeting Records
 
-# Meeting Records
-
-The meeting overview is divided into three categories according to the type of meeting. Namely, they are:
+The meeting overview is divided into two categories according to the type of meeting. Namely, they are:
 
 ---
 
