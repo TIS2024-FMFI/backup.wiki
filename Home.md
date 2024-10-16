@@ -8,6 +8,6 @@ The meeting overview is divided into two categories according to the type of mee
 ---
 
 ## Meetings with the Client
-- [Meeting 1](#)
+- [Meeting 1](https://github.com/TIS2024-FMFI/backup/wiki/Client-Meeting-%E2%80%90-2-10-24)
 
 
