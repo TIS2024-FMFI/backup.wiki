@@ -8,6 +8,7 @@ The meeting overview is divided into two categories according to the type of mee
 - [Meeting 3](https://github.com/TIS2024-FMFI/backup/wiki/Meeting-3-%E2%80%90-22-10-2024)
 - [Meeting 4](https://github.com/TIS2024-FMFI/backup/wiki/Meeting-4-%E2%80%90-29-10-2024)
 - [Meeting 5](https://github.com/TIS2024-FMFI/backup/wiki/Meeting-5-%E2%80%90-07-11-2024)
+- [Meeting 6](https://github.com/TIS2024-FMFI/backup/wiki/Meeting-6-%E2%80%90-20-11-2024)
 
 ---
 
